@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="pulic/images/banner.svg" alt="CampusPulse" width="100%" />
+<img src="public/images/banner.svg" alt="CampusPulse" width="100%" />
 
 <br/>
 
